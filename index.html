@@ -18,19 +18,18 @@
   <meta name="twitter:title" content="Gupta's Dentistree — Advanced Dental Care in Jaipur">
   <meta name="twitter:description" content="Comprehensive, ethical, and painless dental care for your entire family in Pratap Nagar, Jaipur.">
 
-  <!-- Theme & Preload -->
   <meta name="theme-color" content="#004D40">
   <link rel="preload" as="image" href="assets/hero-patient.jpg" fetchpriority="high">
+  <link rel="icon" type="image/png" href="assets/logo.png">
 
   <!-- Google Fonts: Playfair Display & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
 
-  <!-- Favicon (inline tooth-leaf SVG mark) -->
-  <link rel="icon" type="image/png" href="assets/logo.png">
-
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="inner.css">
+  <link rel="stylesheet" href="home-v4.css">
 
   <!-- Structured Data: Dentist / LocalBusiness (verified details only) -->
   <script type="application/ld+json">
@@ -42,6 +41,7 @@
     "url": "https://guptasdentistree.com/",
     "telephone": "+91-98286-25984",
     "email": "drajaygupta3@gmail.com",
+    "openingHours": "Mo-Sa 09:30-13:30, 17:00-21:00",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "34/27, 34/25, Sanganer, Sector 3, Pratap Nagar",
@@ -53,13 +53,6 @@
     "sameAs": [
       "https://www.facebook.com/share/1CvQotHN1L/",
       "https://www.instagram.com/guptasdentistree"
-    ],
-    "medicalSpecialty": [
-      "Prosthodontics",
-      "Implantology",
-      "Cosmetic Dentistry",
-      "Endodontics",
-      "Orthodontics"
     ],
     "founder": [
       {
@@ -80,16 +73,14 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- =========================================================
-       HEADER / NAVIGATION
+       1. HEADER & NAVIGATION
        ========================================================= -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <!-- Brand / Logo -->
       <a href="index.html" class="brand" aria-label="Gupta's Dentistree — Home">
         <img src="assets/logo.png" alt="Gupta's Dentistree — Experience The Advanced And Painless Dentistry Since 2017" class="brand-logo-img" width="298" height="162">
       </a>
 
-      <!-- Center Navigation -->
       <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link is-active">Home</a></li>
@@ -97,9 +88,7 @@
           <li class="nav-item-dropdown">
             <button type="button" class="nav-link nav-dropdown-toggle" id="treatments-toggle" aria-expanded="false" aria-controls="treatments-menu">
               Treatments
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <div class="dropdown-menu" id="treatments-menu" role="menu" aria-label="Dental treatments">
               <div class="dropdown-grid">
@@ -129,31 +118,26 @@
           <li><a href="contact-us/index.html" class="nav-link">Contact</a></li>
         </ul>
 
-        <!-- Mobile drawer CTAs -->
         <div class="mobile-nav-actions">
           <a href="tel:+919828625984" class="btn btn-outline btn-full">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             +91 98286 25984
           </a>
-          <button type="button" class="btn btn-primary btn-full" data-open-modal="appointment-modal">
+          <a href="appointment/index.html" class="btn btn-primary btn-full">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             Book Appointment
-          </button>
+          </a>
         </div>
       </nav>
 
-      <!-- Right Side Actions -->
       <div class="header-actions">
         <a href="tel:+919828625984" class="header-phone" aria-label="Call Gupta's Dentistree at +91 98286 25984">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>+91 98286 25984</span>
         </a>
-        <button type="button" class="btn btn-primary btn-header" data-open-modal="appointment-modal">
-          Book Appointment
-        </button>
+        <a href="appointment/index.html" class="btn btn-primary btn-header">Book Appointment</a>
       </div>
 
-      <!-- Mobile Hamburger -->
       <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
         <span class="hamburger-bar"></span>
         <span class="hamburger-bar"></span>
@@ -164,10 +148,9 @@
 
   <main id="main-content">
     <!-- =========================================================
-         HERO SECTION
+         2. HERO SECTION
          ========================================================= -->
-    <section class="hero" id="home" aria-labelledby="hero-heading">
-      <!-- Right-side background photography blended cleanly into white/mint -->
+    <section class="hero v4-hero" id="home" aria-labelledby="hero-heading">
       <div class="hero-media" aria-hidden="true">
         <img
           src="assets/hero-patient.jpg"
@@ -178,7 +161,6 @@
           fetchpriority="high"
         >
         <div class="hero-media-fade"></div>
-        <!-- Soft organic curved mint corner accent matching approved design -->
         <svg class="hero-curve" viewBox="0 0 360 190" fill="none" preserveAspectRatio="none">
           <path d="M0 190C90 120 205 60 360 0V190H0Z" fill="#DDF1EA" fill-opacity="0.88"/>
         </svg>
@@ -195,10 +177,10 @@
           </p>
 
           <div class="hero-ctas">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="appointment-modal">
+            <a href="appointment/index.html" class="btn btn-primary btn-lg">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
               Book an Appointment
-            </button>
+            </a>
             <a href="tel:+919828625984" class="btn btn-outline btn-lg">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               Call Now
@@ -207,20 +189,20 @@
 
           <ul class="hero-benefits" aria-label="Clinic highlights">
             <li class="hero-benefit">
-              <svg class="benefit-icon" width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="benefit-icon" width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M16 7.5C13.5 5 9 5.3 7.2 8.2c-1.7 2.7-1.3 6.7-.2 10.2 1.1 3.7 2.5 8.6 4.7 8.6 1.6 0 1.8-4.5 4.3-4.5s2.7 4.5 4.3 4.5c2.2 0 3.6-4.9 4.7-8.6 1.1-3.5 1.5-7.5-.2-10.2C23 5.3 18.5 5 16 7.5Z"/>
               </svg>
               <span>Experienced<br>Dentists</span>
             </li>
             <li class="hero-benefit">
-              <svg class="benefit-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="benefit-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                 <path d="m9 12 2 2 4-4"/>
               </svg>
               <span>Advanced<br>Technology</span>
             </li>
             <li class="hero-benefit">
-              <svg class="benefit-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="benefit-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
                 <circle cx="9" cy="7" r="4"/>
                 <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
@@ -229,7 +211,7 @@
               <span>Personalized<br>Care</span>
             </li>
             <li class="hero-benefit">
-              <svg class="benefit-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="benefit-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M6 3h12l4 6-10 13L2 9Z"/>
                 <path d="M11 3 8 9l4 13 4-13-3-6"/>
                 <path d="M2 9h20"/>
@@ -239,7 +221,6 @@
           </ul>
         </div>
 
-        <!-- Mobile-only clean framed portrait -->
         <div class="hero-mobile-media">
           <img
             src="assets/hero-patient.jpg"
@@ -253,13 +234,13 @@
     </section>
 
     <!-- =========================================================
-         TRUST INDICATORS / STATISTICS STRIP
+         3. TRUST STATISTICS STRIP (verified values from live site)
          ========================================================= -->
-    <section class="stats-section" aria-label="Clinic statistics">
+    <section class="stats-section v4-stats" aria-label="Clinic statistics">
       <div class="container">
         <div class="stats-strip reveal">
           <div class="stat-item">
-            <svg class="stat-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="stat-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
               <circle cx="9" cy="7" r="4"/>
               <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
@@ -272,7 +253,7 @@
           </div>
 
           <div class="stat-item">
-            <svg class="stat-icon" width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="stat-icon" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M16 7.5C13.5 5 9 5.3 7.2 8.2c-1.7 2.7-1.3 6.7-.2 10.2 1.1 3.7 2.5 8.6 4.7 8.6 1.6 0 1.8-4.5 4.3-4.5s2.7 4.5 4.3 4.5c2.2 0 3.6-4.9 4.7-8.6 1.1-3.5 1.5-7.5-.2-10.2C23 5.3 18.5 5 16 7.5Z"/>
               <path d="M16 11v3m-1.5-1.5h3"/>
             </svg>
@@ -283,17 +264,17 @@
           </div>
 
           <div class="stat-item">
-            <svg class="stat-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="stat-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
             </svg>
             <div class="stat-text">
               <span class="stat-value">4.8 <span class="stat-star" aria-hidden="true">&#9733;</span></span>
-              <span class="stat-label">Patient Rating</span>
+              <span class="stat-label">Doctor Rating</span>
             </div>
           </div>
 
           <div class="stat-item">
-            <svg class="stat-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="stat-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
               <circle cx="12" cy="10" r="3"/>
             </svg>
@@ -307,19 +288,17 @@
     </section>
 
     <!-- =========================================================
-         OUR TREATMENTS SECTION
+         4. OUR TREATMENTS (6×2 GRID)
          ========================================================= -->
-    <section class="treatments-section" id="treatments" aria-labelledby="treatments-heading">
-      <!-- Subtle decorative mint botanical curves on edges -->
+    <section class="v4-section" id="treatments" aria-labelledby="treatments-heading">
       <svg class="edge-leaf edge-leaf-left" viewBox="0 0 120 160" fill="none" aria-hidden="true">
         <path d="M-20 40C40 15 95 55 88 128C40 122 -5 92 -20 40Z" fill="#DDF1EA" fill-opacity="0.72"/>
-        <path d="M-12 108C25 84 62 94 74 138C36 144 4 132 -12 108Z" fill="#DDF1EA" fill-opacity="0.48"/>
       </svg>
       <svg class="edge-curve-right" viewBox="0 0 280 280" fill="none" aria-hidden="true">
-        <path d="M280 0C225 90 120 130 0 215V280H280V0Z" fill="#E8F5F0" fill-opacity="0.78"/>
+        <path d="M280 0C225 90 120 130 0 215V280H280V0Z" fill="#E8F5F0" fill-opacity="0.7"/>
       </svg>
 
-      <div class="container">
+      <div class="container" style="position:relative;z-index:2">
         <div class="section-header reveal">
           <p class="eyebrow">Our Treatments</p>
           <h2 id="treatments-heading" class="section-title">Comprehensive Dental Care Under One Roof</h2>
@@ -329,158 +308,86 @@
         </div>
 
         <div class="treatments-grid reveal">
-          <!-- 1. Scaling & Polishing -->
           <a href="services/scaling-polishing/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M24 13c-3.2-3.2-8.8-2.8-11.2 1-2.1 3.3-1.6 8.2-.2 12.6 1.5 4.6 3.2 10.9 5.9 10.9 2.1 0 2.3-5.3 5.5-5.3s3.4 5.3 5.5 5.3c2.7 0 4.4-6.3 5.9-10.9 1.4-4.4 1.9-9.3-.2-12.6-2.4-3.8-8-4.2-11.2-1Z"/>
-                <path d="M36 9v6m-3-3h6"/>
-                <path d="M10 21v3m-1.5-1.5h3"/>
-                <path d="M17.5 18.5c1-1.2 2.4-1.8 3.8-1.8"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M24 13c-3.2-3.2-8.8-2.8-11.2 1-2.1 3.3-1.6 8.2-.2 12.6 1.5 4.6 3.2 10.9 5.9 10.9 2.1 0 2.3-5.3 5.5-5.3s3.4 5.3 5.5 5.3c2.7 0 4.4-6.3 5.9-10.9 1.4-4.4 1.9-9.3-.2-12.6-2.4-3.8-8-4.2-11.2-1Z"/><path d="M36 9v6m-3-3h6"/><path d="M10 21v3m-1.5-1.5h3"/><path d="M17.5 18.5c1-1.2 2.4-1.8 3.8-1.8"/></svg>
             </span>
             <h3 class="treatment-name">Scaling &amp;<br>Polishing</h3>
           </a>
 
-          <!-- 2. Root Canal Treatment -->
           <a href="services/root-canal-treatment/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M24 12.5c-3.2-3.2-9-2.8-11.4 1.1-2.2 3.5-1.7 8.4-.2 12.9 1.5 4.7 3.2 11 5.9 11 2.2 0 2.4-5.4 5.7-5.4s3.5 5.4 5.7 5.4c2.7 0 4.4-6.3 5.9-11 1.5-4.5 2-9.4-.2-12.9-2.4-3.9-8.2-4.3-11.4-1.1Z"/>
-                <path d="M20.5 18.5c1.8 1.5 1.2 6.5-1 14"/>
-                <path d="M27.5 18.5c-1.8 1.5-1.2 6.5 1 14"/>
-                <circle cx="24" cy="18" r="2.2" fill="currentColor" fill-opacity="0.18"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12.5c-3.2-3.2-9-2.8-11.4 1.1-2.2 3.5-1.7 8.4-.2 12.9 1.5 4.7 3.2 11 5.9 11 2.2 0 2.4-5.4 5.7-5.4s3.5 5.4 5.7 5.4c2.7 0 4.4-6.3 5.9-11 1.5-4.5 2-9.4-.2-12.9-2.4-3.9-8.2-4.3-11.4-1.1Z"/><path d="M20.5 18.5c1.8 1.5 1.2 6.5-1 14"/><path d="M27.5 18.5c-1.8 1.5-1.2 6.5 1 14"/><circle cx="24" cy="18" r="2.2" fill="currentColor" fill-opacity="0.18"/></svg>
             </span>
             <h3 class="treatment-name">Root Canal<br>Treatment</h3>
           </a>
 
-          <!-- 3. Dental Fillings -->
           <a href="services/dental-fillings/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M24 12.5c-3.2-3.2-9-2.8-11.4 1.1-2.2 3.5-1.7 8.4-.2 12.9 1.5 4.7 3.2 11 5.9 11 2.2 0 2.4-5.4 5.7-5.4s3.5 5.4 5.7 5.4c2.7 0 4.4-6.3 5.9-11 1.5-4.5 2-9.4-.2-12.9-2.4-3.9-8.2-4.3-11.4-1.1Z"/>
-                <path d="M18 14c1.2 3.2 3.5 4.8 6 4.8s4.8-1.6 6-4.8" fill="currentColor" fill-opacity="0.18"/>
-                <path d="M20 22h8"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12.5c-3.2-3.2-9-2.8-11.4 1.1-2.2 3.5-1.7 8.4-.2 12.9 1.5 4.7 3.2 11 5.9 11 2.2 0 2.4-5.4 5.7-5.4s3.5 5.4 5.7 5.4c2.7 0 4.4-6.3 5.9-11 1.5-4.5 2-9.4-.2-12.9-2.4-3.9-8.2-4.3-11.4-1.1Z"/><path d="M18 14c1.2 3.2 3.5 4.8 6 4.8s4.8-1.6 6-4.8" fill="currentColor" fill-opacity="0.18"/><path d="M20 22h8"/></svg>
             </span>
             <h3 class="treatment-name">Dental<br>Fillings</h3>
           </a>
 
-          <!-- 4. Crowns & Bridges -->
           <a href="services/crowns-bridges/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 21c0-3 2-5 4.8-5 1.7 0 2.7.9 3.2 1.8.5-.9 1.5-1.8 3.2-1.8s2.7.9 3.2 1.8c.5-.9 1.5-1.8 3.2-1.8s2.7.9 3.2 1.8c.5-.9 1.5-1.8 3.2-1.8s2.7.9 3.2 1.8c.5-.9 1.5-1.8 3.2-1.8C39 16 42 18 42 21v7c0 2.8-1.8 4.5-4.5 4.5H10.5C7.8 32.5 6 30.8 6 28v-7Z"/>
-                <line x1="18" y1="18" x2="18" y2="32.5"/>
-                <line x1="30" y1="18" x2="30" y2="32.5"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21c0-3 2-5 4.8-5 1.7 0 2.7.9 3.2 1.8.5-.9 1.5-1.8 3.2-1.8s2.7.9 3.2 1.8c.5-.9 1.5-1.8 3.2-1.8s2.7.9 3.2 1.8c.5-.9 1.5-1.8 3.2-1.8s2.7.9 3.2 1.8c.5-.9 1.5-1.8 3.2-1.8C39 16 42 18 42 21v7c0 2.8-1.8 4.5-4.5 4.5H10.5C7.8 32.5 6 30.8 6 28v-7Z"/><line x1="18" y1="18" x2="18" y2="32.5"/><line x1="30" y1="18" x2="30" y2="32.5"/></svg>
             </span>
             <h3 class="treatment-name">Crowns &amp;<br>Bridges</h3>
           </a>
 
-          <!-- 5. Smile Designing -->
           <a href="services/cosmetic-dentistry-smile-designing/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 22c3.8 9.2 11 13.5 15 13.5S35.2 31.2 39 22"/>
-                <path d="M12.5 23.2c3.4 4.2 7.4 6.2 11.5 6.2s8.1-2 11.5-6.2"/>
-                <path d="M35 11v6m-3-3h6"/>
-                <path d="M13 13v3m-1.5-1.5h3"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22c3.8 9.2 11 13.5 15 13.5S35.2 31.2 39 22"/><path d="M12.5 23.2c3.4 4.2 7.4 6.2 11.5 6.2s8.1-2 11.5-6.2"/><path d="M35 11v6m-3-3h6"/><path d="M13 13v3m-1.5-1.5h3"/></svg>
             </span>
             <h3 class="treatment-name">Smile<br>Designing</h3>
           </a>
 
-          <!-- 6. Orthodontic Treatment -->
           <a href="services/orthodontic-treatment/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 22c0-4.2 3-7 7-7h20c4 0 7 2.8 7 7v4c0 4.2-3 7-7 7H14c-4 0-7-2.8-7-7v-4Z"/>
-                <line x1="7" y1="24" x2="41" y2="24"/>
-                <rect x="12" y="21" width="5.5" height="6" rx="1" fill="#FFFFFF"/>
-                <rect x="21.25" y="21" width="5.5" height="6" rx="1" fill="#FFFFFF"/>
-                <rect x="30.5" y="21" width="5.5" height="6" rx="1" fill="#FFFFFF"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22c0-4.2 3-7 7-7h20c4 0 7 2.8 7 7v4c0 4.2-3 7-7 7H14c-4 0-7-2.8-7-7v-4Z"/><line x1="7" y1="24" x2="41" y2="24"/><rect x="12" y="21" width="5.5" height="6" rx="1" fill="#FFFFFF"/><rect x="21.25" y="21" width="5.5" height="6" rx="1" fill="#FFFFFF"/><rect x="30.5" y="21" width="5.5" height="6" rx="1" fill="#FFFFFF"/></svg>
             </span>
             <h3 class="treatment-name">Orthodontic<br>Treatment</h3>
           </a>
 
-          <!-- 7. Tooth Extraction -->
           <a href="services/extraction/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M23.5 13c-3-3-8.5-2.6-10.8 1.2-2.1 3.3-1.6 8-.2 12.4 1.4 4.5 3.1 10.6 5.7 10.6 2 0 2.3-5.2 5.3-5.2s3.3 5.2 5.3 5.2c2.6 0 4.3-6.1 5.7-10.6.8-2.6 1.2-5.4.8-7.9"/>
-                <path d="m30 10 8 8m0-8-8 8"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M23.5 13c-3-3-8.5-2.6-10.8 1.2-2.1 3.3-1.6 8-.2 12.4 1.4 4.5 3.1 10.6 5.7 10.6 2 0 2.3-5.2 5.3-5.2s3.3 5.2 5.3 5.2c2.6 0 4.3-6.1 5.7-10.6.8-2.6 1.2-5.4.8-7.9"/><path d="m30 10 8 8m0-8-8 8"/></svg>
             </span>
             <h3 class="treatment-name">Tooth<br>Extraction</h3>
           </a>
 
-          <!-- 8. Post & Core -->
           <a href="services/post-and-core/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 18c0-4 3-7 7-7s7 3 7 7v4H17v-4Z"/>
-                <rect x="20.5" y="22" width="7" height="14" rx="1.5"/>
-                <path d="M20.5 26h7m-7 4h7m-7 4h7"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18c0-4 3-7 7-7s7 3 7 7v4H17v-4Z"/><rect x="20.5" y="22" width="7" height="14" rx="1.5"/><path d="M20.5 26h7m-7 4h7m-7 4h7"/></svg>
             </span>
             <h3 class="treatment-name">Post &amp;<br>Core</h3>
           </a>
 
-          <!-- 9. Full Mouth Rehabilitation -->
           <a href="services/full-mouth-rehabilitation/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M8 21c2.5-6 9-9 16-9s13.5 3 16 9"/>
-                <path d="M8 27c2.5 6 9 9 16 9s13.5-3 16-9"/>
-                <rect x="9" y="19" width="6" height="10" rx="2"/>
-                <rect x="16.5" y="18" width="6.5" height="12" rx="2"/>
-                <rect x="25" y="18" width="6.5" height="12" rx="2"/>
-                <rect x="33" y="19" width="6" height="10" rx="2"/>
-                <line x1="8" y1="24" x2="40" y2="24"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21c2.5-6 9-9 16-9s13.5 3 16 9"/><path d="M8 27c2.5 6 9 9 16 9s13.5-3 16-9"/><rect x="9" y="19" width="6" height="10" rx="2"/><rect x="16.5" y="18" width="6.5" height="12" rx="2"/><rect x="25" y="18" width="6.5" height="12" rx="2"/><rect x="33" y="19" width="6" height="10" rx="2"/><line x1="8" y1="24" x2="40" y2="24"/></svg>
             </span>
             <h3 class="treatment-name">Full Mouth<br>Rehabilitation</h3>
           </a>
 
-          <!-- 10. Complete Dentures -->
           <a href="services/complete-denture/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 22c0-5 7.6-8 17-8s17 3 17 8c0 6-5.5 13-17 13S7 28 7 22Z"/>
-                <path d="M9.5 22.5c3 2.5 8.5 3.8 14.5 3.8s11.5-1.3 14.5-3.8"/>
-                <line x1="17" y1="19.5" x2="17" y2="25.5"/>
-                <line x1="24" y1="19" x2="24" y2="26.2"/>
-                <line x1="31" y1="19.5" x2="31" y2="25.5"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22c0-5 7.6-8 17-8s17 3 17 8c0 6-5.5 13-17 13S7 28 7 22Z"/><path d="M9.5 22.5c3 2.5 8.5 3.8 14.5 3.8s11.5-1.3 14.5-3.8"/><line x1="17" y1="19.5" x2="17" y2="25.5"/><line x1="24" y1="19" x2="24" y2="26.2"/><line x1="31" y1="19.5" x2="31" y2="25.5"/></svg>
             </span>
             <h3 class="treatment-name">Complete<br>Dentures</h3>
           </a>
 
-          <!-- 11. Dental Implants -->
           <a href="services/implants/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M24 11.5c-2.6-2.4-7.2-2-8.8 1.2-1.2 2.4-.7 5.8.6 8.3h16.4c1.3-2.5 1.8-5.9.6-8.3-1.6-3.2-6.2-3.6-8.8-1.2Z"/>
-                <path d="M18.5 21h11l-1.5 15.5c-.1.9-.9 1.5-1.8 1.5h-4.4c-.9 0-1.7-.6-1.8-1.5L18.5 21Z"/>
-                <line x1="19" y1="25.5" x2="29" y2="24"/>
-                <line x1="19.5" y1="29.5" x2="28.5" y2="28"/>
-                <line x1="20" y1="33.5" x2="28" y2="32"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M24 11.5c-2.6-2.4-7.2-2-8.8 1.2-1.2 2.4-.7 5.8.6 8.3h16.4c1.3-2.5 1.8-5.9.6-8.3-1.6-3.2-6.2-3.6-8.8-1.2Z"/><path d="M18.5 21h11l-1.5 15.5c-.1.9-.9 1.5-1.8 1.5h-4.4c-.9 0-1.7-.6-1.8-1.5L18.5 21Z"/><line x1="19" y1="25.5" x2="29" y2="24"/><line x1="19.5" y1="29.5" x2="28.5" y2="28"/><line x1="20" y1="33.5" x2="28" y2="32"/></svg>
             </span>
             <h3 class="treatment-name">Dental<br>Implants</h3>
           </a>
 
-          <!-- 12. Veneers -->
           <a href="services/veneers/index.html" class="treatment-card">
             <span class="treatment-icon" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M24 12.5c-3.2-3.2-9-2.8-11.4 1.1-2.2 3.5-1.7 8.4-.2 12.9 1.5 4.7 3.2 11 5.9 11 2.2 0 2.4-5.4 5.7-5.4s3.5 5.4 5.7 5.4c2.7 0 4.4-6.3 5.9-11 1.5-4.5 2-9.4-.2-12.9-2.4-3.9-8.2-4.3-11.4-1.1Z"/>
-                <path d="M16.5 17.5c0 4.5 1.8 9.2 4.5 11.2" opacity="0.72"/>
-                <path d="M35.5 11.5v5m-2.5-2.5h5"/>
-              </svg>
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12.5c-3.2-3.2-9-2.8-11.4 1.1-2.2 3.5-1.7 8.4-.2 12.9 1.5 4.7 3.2 11 5.9 11 2.2 0 2.4-5.4 5.7-5.4s3.5 5.4 5.7 5.4c2.7 0 4.4-6.3 5.9-11 1.5-4.5 2-9.4-.2-12.9-2.4-3.9-8.2-4.3-11.4-1.1Z"/><path d="M16.5 17.5c0 4.5 1.8 9.2 4.5 11.2" opacity="0.72"/><path d="M35.5 11.5v5m-2.5-2.5h5"/></svg>
             </span>
             <h3 class="treatment-name">Veneers</h3>
           </a>
@@ -496,78 +403,245 @@
     </section>
 
     <!-- =========================================================
-         ABOUT GUPTA'S DENTISTREE SECTION
+         5. WHY CHOOSE GUPTA'S DENTISTREE (immediately after Treatments)
          ========================================================= -->
-    <section class="about-section" id="about" aria-labelledby="about-heading">
-      <div class="container about-grid">
-        <!-- Real photograph of Dr. Ajay Gupta & Dr. Nikita Gupta at their clinic -->
-        <div class="about-media reveal">
-          <div class="about-photo-frame">
-            <img
-              src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/IMG_4128.jpg?w=1200&amp;ssl=1"
-              onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://guptasdentistree.com/wp-content/uploads/2026/10/IMG_4128.jpg';}"
-              alt="Dr. Ajay Gupta and Dr. Nikita Gupta seated together inside Gupta's Dentistree dental clinic in Pratap Nagar, Jaipur"
-              class="about-photo"
-              loading="lazy"
-              width="1200"
-              height="900"
-            >
-          </div>
-          <div class="about-caption-pill">
-            <span class="caption-name">Dr. Ajay Gupta <span class="caption-sep">&amp;</span> Dr. Nikita Gupta</span>
-            <span class="caption-role">Founders &amp; Directors &middot; BDS, MDS &middot; BDS</span>
-          </div>
+    <section class="v4-section v4-section-alt" id="why-choose" aria-labelledby="why-heading">
+      <div class="container why-grid">
+        <div class="why-media-frame reveal">
+          <img
+            src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/IMG_4059.jpg?w=1200&amp;ssl=1"
+            onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://guptasdentistree.com/wp-content/uploads/2026/10/IMG_4059.jpg';}"
+            alt="Modern dental consultation room at Gupta's Dentistree in Pratap Nagar, Jaipur"
+            loading="lazy"
+            width="1200"
+            height="900"
+          >
         </div>
 
-        <div class="about-content reveal">
-          <p class="eyebrow">About Gupta’s Dentistree</p>
-          <h2 id="about-heading" class="section-title">
-            A Family Dental Clinic<br>You Can Trust
-          </h2>
-          <p class="about-desc">
-            Led by <strong>Dr. Ajay Gupta</strong> (Prosthodontist &amp; Implantologist) and <strong>Dr. Nikita Gupta</strong> (Cosmetic &amp; Root Canal Specialist), Gupta’s Dentistree combines clinical expertise, modern technology and a patient-first approach to deliver high-quality, long-lasting dental care in Jaipur.
+        <div class="reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2 id="why-heading" class="section-title">Why Choose Gupta’s Dentistree?</h2>
+          <p class="why-desc">
+            A trusted name for comprehensive, ethical and patient-centric dental care in Pratap Nagar, Jaipur.
           </p>
 
-          <ul class="about-checklist">
-            <li>
-              <span class="check-badge" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <div class="why-features">
+            <article class="why-feature-card">
+              <span class="why-feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
               </span>
-              <span>Experienced &amp; compassionate dentists</span>
-            </li>
-            <li>
-              <span class="check-badge" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              </span>
-              <span>Modern, hygienic and comfortable clinic</span>
-            </li>
-            <li>
-              <span class="check-badge" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              </span>
-              <span>Personalized treatment plans</span>
-            </li>
-            <li>
-              <span class="check-badge" aria-hidden="true">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              </span>
-              <span>Focus on long-term oral health</span>
-            </li>
-          </ul>
+              <h3>Experienced Dental Specialists</h3>
+              <p>Led by MDS Prosthodontist Dr. Ajay Gupta and Cosmetic &amp; RCT Specialist Dr. Nikita Gupta.</p>
+            </article>
 
-          <a href="about-us/index.html" class="btn btn-primary btn-lg">
-            Know More About Us
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+            <article class="why-feature-card">
+              <span class="why-feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <h3>Modern Technology</h3>
+              <p>Digital X-rays and precision techniques for accurate diagnosis and smoother procedures.</p>
+            </article>
+
+            <article class="why-feature-card">
+              <span class="why-feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <h3>Strict Hygiene &amp; Safety</h3>
+              <p>Dedicated clinic sterilization protocols to keep every instrument and room clean and safe.</p>
+            </article>
+
+            <article class="why-feature-card">
+              <span class="why-feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </span>
+              <h3>Personalized Care</h3>
+              <p>Clear explanations, honest treatment options, and care plans tailored around your comfort.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         PATIENT TESTIMONIALS SECTION (FULL-WIDTH DARK TEAL)
+         6. MEET OUR DENTISTS — ALTERNATING FULL-WIDTH PANELS
          ========================================================= -->
-    <section class="testimonials-section" id="reviews" aria-labelledby="reviews-heading">
-      <div class="container testimonials-grid">
+    <section class="v4-section" id="doctors" aria-labelledby="doctors-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Meet Our Dentists</p>
+          <h2 id="doctors-heading" class="section-title">The Experts Behind Your Healthy Smile</h2>
+          <p class="section-desc">
+            Led by Dr. Ajay Gupta and Dr. Nikita Gupta, our team combines clinical expertise with a compassionate approach to deliver high-quality dental care.
+          </p>
+        </div>
+
+        <div class="dentists-stack">
+          <!-- DOCTOR 1: DR. AJAY GUPTA (Image LEFT, Details RIGHT) -->
+          <article class="dentist-panel reveal">
+            <div class="dentist-panel-media">
+              <img
+                src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2025/08/Untitled-900-x-1157-px.png?fit=900%2C1157&amp;ssl=1"
+                onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://guptasdentistree.com/wp-content/uploads/2025/08/Untitled-900-x-1157-px.png';}"
+                alt="Dr. Ajay Gupta — Owner &amp; Director, Prosthodontist &amp; Implantologist at Gupta's Dentistree"
+                loading="lazy"
+                width="900"
+                height="1157"
+              >
+            </div>
+            <div class="dentist-panel-body">
+              <p class="dentist-panel-eyebrow">Owner &amp; Director &middot; Rating 4.7/5</p>
+              <h3 class="dentist-panel-name">Dr. Ajay Gupta</h3>
+              <p class="dentist-panel-qual">BDS, MDS &middot; Prosthodontist &amp; Implantologist</p>
+              <p class="dentist-panel-bio">
+                Dr. Ajay Gupta is an experienced Prosthodontist and Implantologist with over 10 years of expertise in restoring smiles with precision and care. Combining advanced clinical skills with an academic background as an Associate Professor in Jaipur, he delivers modern, personalized dental solutions that focus on both function and aesthetics.
+              </p>
+              <div class="dentist-expertise">
+                <span class="tag-pill">Dental Implants &amp; Smile Makeovers</span>
+                <span class="tag-pill">Crowns, Bridges &amp; Dentures</span>
+                <span class="tag-pill">Full Mouth Rehabilitation</span>
+              </div>
+              <a href="teams/dr-ajay-gupta/index.html" class="btn btn-primary dentist-panel-cta">
+                View Full Profile
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- DOCTOR 2: DR. NIKITA GUPTA (Details LEFT, Image RIGHT) -->
+          <article class="dentist-panel dentist-panel-mint dentist-panel-reverse reveal">
+            <div class="dentist-panel-body">
+              <p class="dentist-panel-eyebrow">Owner &amp; Director &middot; Rating 4.8/5</p>
+              <h3 class="dentist-panel-name">Dr. Nikita Gupta</h3>
+              <p class="dentist-panel-qual">BDS &middot; Cosmetic &amp; Root Canal Specialist</p>
+              <p class="dentist-panel-bio">
+                Dr. Nikita Gupta is a skilled Cosmetic Dentist and Root Canal Specialist dedicated to delivering high-quality, patient-focused dental care. With years of experience and advanced clinical exposure at Pacific Dental College, Udaipur, she combines precision with a gentle approach to ensure comfortable, pain-free treatments while enhancing the natural beauty of every smile.
+              </p>
+              <div class="dentist-expertise">
+                <span class="tag-pill">Root Canal Treatment (RCT)</span>
+                <span class="tag-pill">Cosmetic Dentistry</span>
+                <span class="tag-pill">Smile Enhancement</span>
+              </div>
+              <a href="teams/dr-nikita-gupta/index.html" class="btn btn-primary dentist-panel-cta">
+                View Full Profile
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+            <div class="dentist-panel-media">
+              <img
+                src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2025/08/Untitled-900-x-1157-px-1.png?fit=900%2C1157&amp;ssl=1"
+                onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://guptasdentistree.com/wp-content/uploads/2025/08/Untitled-900-x-1157-px-1.png';}"
+                alt="Dr. Nikita Gupta — Owner &amp; Director, Cosmetic &amp; Root Canal Specialist at Gupta's Dentistree"
+                loading="lazy"
+                width="900"
+                height="1157"
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. YOUR DENTAL JOURNEY WITH US (SOFT MINT BAND)
+         ========================================================= -->
+    <section class="v4-section v4-section-mint" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">How It Works</p>
+          <h2 id="journey-heading" class="section-title">Your Dental Journey With Us</h2>
+          <p class="section-desc">
+            A simple, transparent and comfortable process from consultation to long-term care.
+          </p>
+        </div>
+
+        <div class="journey-grid reveal">
+          <article class="journey-step">
+            <span class="journey-circle" aria-hidden="true">
+              <span class="journey-num">1</span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </span>
+            <h3>Consultation</h3>
+            <p>Understand your concerns and goals.</p>
+          </article>
+
+          <article class="journey-step">
+            <span class="journey-circle" aria-hidden="true">
+              <span class="journey-num">2</span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <h3>Diagnosis</h3>
+            <p>Detailed examination with modern tools.</p>
+          </article>
+
+          <article class="journey-step">
+            <span class="journey-circle" aria-hidden="true">
+              <span class="journey-num">3</span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+            <h3>Personalized Treatment</h3>
+            <p>A plan designed for your needs.</p>
+          </article>
+
+          <article class="journey-step">
+            <span class="journey-circle" aria-hidden="true">
+              <span class="journey-num">4</span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </span>
+            <h3>Follow-up Care</h3>
+            <p>Ongoing support for long-term oral health.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. A GLIMPSE INSIDE OUR CLINIC (LEFT INTRO + 4 PHOTO TILES)
+         ========================================================= -->
+    <section class="v4-section" id="clinic-gallery" aria-labelledby="glimpse-heading">
+      <div class="container glimpse-grid">
+        <div class="reveal">
+          <p class="eyebrow">Clinic Tour</p>
+          <h2 id="glimpse-heading" class="section-title">A Glimpse Inside Our Clinic</h2>
+          <p class="why-desc">
+            A modern, well-equipped and comfortable space designed to make your dental experience relaxed and stress-free.
+          </p>
+          <div style="margin-top:22px">
+            <a href="gallery-page/index.html" class="btn btn-primary btn-lg">
+              Explore Smile Gallery
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="glimpse-tiles reveal">
+          <button type="button" class="gallery-item glimpse-tile" data-lightbox-src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/IMG_4128.jpg?ssl=1" data-lightbox-alt="Dr. Ajay Gupta and Dr. Nikita Gupta at Gupta's Dentistree reception wall">
+            <img src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/IMG_4128.jpg?w=900&amp;ssl=1" alt="Clinic team seated inside Gupta's Dentistree" loading="lazy">
+            <span class="gallery-caption">Clinic Team &amp; Reception</span>
+          </button>
+
+          <button type="button" class="gallery-item glimpse-tile" data-lightbox-src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/IMG_4068.jpg?ssl=1" data-lightbox-alt="Dr. Nikita Gupta explaining treatment in the consultation room">
+            <img src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/IMG_4068.jpg?w=900&amp;ssl=1" alt="Dental treatment consultation room at Gupta's Dentistree" loading="lazy">
+            <span class="gallery-caption">Consultation &amp; Treatment Room</span>
+          </button>
+
+          <button type="button" class="gallery-item glimpse-tile" data-lightbox-src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/Untitled-design-2026-10-10T104125.807.png?ssl=1" data-lightbox-alt="Sterilization autoclave equipment at Gupta's Dentistree">
+            <img src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/Untitled-design-2026-10-10T104125.807.png?w=900&amp;ssl=1" alt="Sterilization autoclave unit at Gupta's Dentistree" loading="lazy">
+            <span class="gallery-caption">Sterilization Equipment</span>
+          </button>
+
+          <button type="button" class="gallery-item glimpse-tile" data-lightbox-src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/Untitled-design-2026-10-10T105745.061.png?ssl=1" data-lightbox-alt="Gupta's Dentistree clinic exterior in Sector 3, Pratap Nagar, Jaipur">
+            <img src="https://i0.wp.com/guptasdentistree.com/wp-content/uploads/2026/10/Untitled-design-2026-10-10T105745.061.png?w=900&amp;ssl=1" alt="Gupta's Dentistree clinic exterior in Pratap Nagar, Jaipur" loading="lazy">
+            <span class="gallery-caption">Clinic Exterior, Jaipur</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. PATIENT TESTIMONIALS (FULL-WIDTH DARK TEAL)
+         ========================================================= -->
+    <section class="testimonials-section v4-testimonials" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container v4-testimonials-grid">
         <div class="testimonials-intro">
           <h2 id="reviews-heading" class="testimonials-title">
             What Our<br>Patients Say
@@ -577,8 +651,6 @@
           </p>
         </div>
 
-        <div class="testimonials-divider" aria-hidden="true"></div>
-
         <div class="carousel-wrapper" aria-roledescription="carousel" aria-label="Patient Google reviews">
           <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Previous review">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
@@ -586,18 +658,10 @@
 
           <div class="carousel-viewport" id="carousel-viewport">
             <div class="carousel-track" id="carousel-track">
-              <!-- Slide 1: Monika Khurana (verified 5/5 Google review) -->
               <article class="review-card" aria-label="Review 1 of 5">
                 <div class="review-top">
-                  <svg class="google-logo" width="24" height="24" viewBox="0 0 48 48" aria-label="Google review" role="img">
-                    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                  </svg>
-                  <div class="review-stars" aria-label="5 out of 5 stars">
-                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                  </div>
+                  <svg class="google-logo" width="22" height="22" viewBox="0 0 48 48" aria-label="Google review" role="img"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                  <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
                 </div>
                 <blockquote class="review-quote">
                   &ldquo;I had an excellent experience with my daughter’s dental treatment. The doctor is highly skilled, patient, and genuinely caring. Everything was explained in detail, and the clinic maintains outstanding hygiene standards.&rdquo;
@@ -605,18 +669,10 @@
                 <p class="review-author">&ndash; Monika Khurana</p>
               </article>
 
-              <!-- Slide 2: Er. Salman Khan (verified 5/5 Google review) -->
               <article class="review-card" aria-label="Review 2 of 5">
                 <div class="review-top">
-                  <svg class="google-logo" width="24" height="24" viewBox="0 0 48 48" aria-label="Google review" role="img">
-                    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                  </svg>
-                  <div class="review-stars" aria-label="5 out of 5 stars">
-                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                  </div>
+                  <svg class="google-logo" width="22" height="22" viewBox="0 0 48 48" aria-label="Google review" role="img"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                  <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
                 </div>
                 <blockquote class="review-quote">
                   &ldquo;Had a great experience at Gupta’s Dentistree with Dr. Ajay Gupta and Dr. Nikita Gupta. I visited the clinic for RCT and was very scared, but the entire procedure was completely painless, smooth, and comfortable.&rdquo;
@@ -624,18 +680,10 @@
                 <p class="review-author">&ndash; Er. Salman Khan</p>
               </article>
 
-              <!-- Slide 3: Shivanshi Mathur (verified 5/5 Google review) -->
               <article class="review-card" aria-label="Review 3 of 5">
                 <div class="review-top">
-                  <svg class="google-logo" width="24" height="24" viewBox="0 0 48 48" aria-label="Google review" role="img">
-                    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                  </svg>
-                  <div class="review-stars" aria-label="5 out of 5 stars">
-                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                  </div>
+                  <svg class="google-logo" width="22" height="22" viewBox="0 0 48 48" aria-label="Google review" role="img"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                  <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
                 </div>
                 <blockquote class="review-quote">
                   &ldquo;All the doctors and the staff is very gentle and kind. The knowledge of the doctors is very good and they are thoroughly professional.&rdquo;
@@ -643,18 +691,10 @@
                 <p class="review-author">&ndash; Shivanshi Mathur</p>
               </article>
 
-              <!-- Slide 4: Deepak Singh (verified 5/5 Google review) -->
               <article class="review-card" aria-label="Review 4 of 5">
                 <div class="review-top">
-                  <svg class="google-logo" width="24" height="24" viewBox="0 0 48 48" aria-label="Google review" role="img">
-                    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                  </svg>
-                  <div class="review-stars" aria-label="5 out of 5 stars">
-                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                  </div>
+                  <svg class="google-logo" width="22" height="22" viewBox="0 0 48 48" aria-label="Google review" role="img"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                  <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
                 </div>
                 <blockquote class="review-quote">
                   &ldquo;Excellent job, nice behavior, trained staff.&rdquo;
@@ -662,18 +702,10 @@
                 <p class="review-author">&ndash; Deepak Singh</p>
               </article>
 
-              <!-- Slide 5: Shalini Ramnani (verified 5/5 Google review) -->
               <article class="review-card" aria-label="Review 5 of 5">
                 <div class="review-top">
-                  <svg class="google-logo" width="24" height="24" viewBox="0 0 48 48" aria-label="Google review" role="img">
-                    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                  </svg>
-                  <div class="review-stars" aria-label="5 out of 5 stars">
-                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                  </div>
+                  <svg class="google-logo" width="22" height="22" viewBox="0 0 48 48" aria-label="Google review" role="img"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                  <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
                 </div>
                 <blockquote class="review-quote">
                   &ldquo;I like the way they treat, especially Nikita mam. All sub team was also so polite.&rdquo;
@@ -689,44 +721,135 @@
 
           <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Choose a review"></div>
         </div>
+
+        <!-- Right-side verified rating summary -->
+        <aside class="rating-panel" aria-label="Verified doctor ratings">
+          <span class="rating-score">4.8</span>
+          <span class="rating-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p class="rating-detail">Dr. Nikita Gupta: 4.8/5<br>Dr. Ajay Gupta: 4.7/5<br>Verified Google Reviews</p>
+          <a href="reviews/index.html" class="btn btn-white">Read All Reviews</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. FREQUENTLY ASKED QUESTIONS
+         ========================================================= -->
+    <section class="v4-section" id="faqs" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">FAQs</p>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">
+            Quick answers to some of the most common questions about dental care and treatments at our clinic.
+          </p>
+        </div>
+
+        <div class="faq-layout reveal">
+          <div class="faq-list faq-list-left">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="home-faq-1">
+                <span>How painful is root canal treatment really?</span>
+                <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+              </button>
+              <div class="faq-answer" id="home-faq-1">
+                <div class="faq-answer-inner">You’re numbed with local anesthesia, so there’s little discomfort while it’s happening. Most patients say it’s the toothache beforehand that hurt — root canal treatment relieves that pain. Mild soreness afterward is normal and manageable with basic pain relief.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="home-faq-2">
+                <span>Is a crown always needed after a root canal?</span>
+                <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+              </button>
+              <div class="faq-answer" id="home-faq-2">
+                <div class="faq-answer-inner">In most cases, yes. Once the pulp’s gone, the tooth structure is weaker and more prone to cracking under normal biting pressure. A crown puts that strength back and protects it for years.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="home-faq-3">
+                <span>Do complete dentures look natural?</span>
+                <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+              </button>
+              <div class="faq-answer" id="home-faq-3">
+                <div class="faq-answer-inner">Today’s dentures are shaped and shaded to match your own face and gum color, so they look much more natural than older styles while supporting your facial structure.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="home-faq-4">
+                <span>What is a smile makeover?</span>
+                <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+              </button>
+              <div class="faq-answer" id="home-faq-4">
+                <div class="faq-answer-inner">A smile makeover is a personalized combination of dental treatments designed to improve the appearance of your teeth and smile. It may include teeth whitening, veneers, crowns, or orthodontic treatment, depending on your dental needs.</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="faq-support-panel">
+            <span class="faq-support-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </span>
+            <h3>Have More Questions?</h3>
+            <p>We’re here to help you with personalized advice tailored to your oral health and smile goals.</p>
+            <a href="contact-us/index.html" class="btn btn-primary btn-full">Contact Us</a>
+            <a href="faqs/index.html" class="btn btn-outline btn-full">View All FAQs &rarr;</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         11. FINAL APPOINTMENT CTA BANNER
+         ========================================================= -->
+    <section class="v4-final-cta" aria-labelledby="final-cta-heading">
+      <svg class="final-cta-art" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M24 10.5C20.2 7 13.7 7.3 10.8 11.7c-2.6 3.9-2 9.8-.4 15.1 1.7 5.5 3.7 13.7 6.8 13.7 2.4 0 2.7-6.6 6.8-6.6s4.4 6.6 6.8 6.6c3.1 0 5.1-8.2 6.8-13.7 1.6-5.3 2.2-11.2-.4-15.1-2.9-4.4-9.4-4.7-13.2-1.2Z"/>
+      </svg>
+      <div class="container final-cta-inner">
+        <div class="final-cta-copy">
+          <h2 id="final-cta-heading">Ready to Take Care of Your Smile?</h2>
+          <p>Book a consultation with our dental experts and get personalized care for lasting oral health.</p>
+        </div>
+        <div class="final-cta-actions">
+          <a href="appointment/index.html" class="btn btn-white btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Book an Appointment
+          </a>
+          <a href="tel:+919828625984" class="btn btn-footer-outline btn-lg" style="width:auto">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <!-- =========================================================
-       COMPLETE WEBSITE FOOTER
+       12. COMPLETE FOOTER
        ========================================================= -->
   <footer class="site-footer" id="contact">
     <div class="container">
       <div class="footer-grid">
-        <!-- Column 1: Brand Information -->
         <div class="footer-col footer-brand-col">
           <a href="index.html" class="brand brand-light" aria-label="Gupta's Dentistree — Back to top">
             <img src="assets/logo.png" alt="Gupta's Dentistree — Experience The Advanced And Painless Dentistry Since 2017" class="brand-logo-img" width="298" height="162">
           </a>
-
           <p class="footer-about">
             A trusted dental clinic in Jaipur offering comprehensive, ethical and patient-centric dental care for the entire family.
           </p>
-
-          <!-- Verified official social media profiles only -->
           <div class="social-links" aria-label="Official social media profiles">
             <a href="https://www.instagram.com/guptasdentistree?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Gupta's Dentistree on Instagram">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-              </svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
             <a href="https://www.facebook.com/share/1CvQotHN1L/" target="_blank" rel="noopener noreferrer" aria-label="Gupta's Dentistree on Facebook">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-              </svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             </a>
           </div>
         </div>
 
-        <!-- Column 2: Quick Links -->
         <div class="footer-col">
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
@@ -737,10 +860,10 @@
             <li><a href="reviews/index.html">Reviews</a></li>
             <li><a href="blogs/index.html">Blogs</a></li>
             <li><a href="faqs/index.html">FAQs</a></li>
+            <li><a href="contact-us/index.html">Contact</a></li>
           </ul>
         </div>
 
-        <!-- Column 3: Our Treatments -->
         <div class="footer-col">
           <h3 class="footer-heading">Our Treatments</h3>
           <ul class="footer-links">
@@ -753,40 +876,28 @@
           </ul>
         </div>
 
-        <!-- Column 4: Contact Us -->
         <div class="footer-col">
           <h3 class="footer-heading">Contact Us</h3>
           <ul class="footer-contact">
             <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               <span>34/27, 34/25, Sanganer, Sector 3,<br>Pratap Nagar, Jaipur,<br>Rajasthan 302033</span>
             </li>
             <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <a href="tel:+919828625984">+91 98286 25984</a>
             </li>
             <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="20" height="16" x="2" y="4" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <a href="mailto:drajaygupta3@gmail.com">drajaygupta3@gmail.com</a>
             </li>
             <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-              </svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
               <a href="https://wa.me/919828625984" target="_blank" rel="noopener noreferrer">WhatsApp: +91 98286 25984</a>
             </li>
           </ul>
         </div>
 
-        <!-- Column 5: Clinic Hours -->
         <div class="footer-col footer-hours-col">
           <h3 class="footer-heading footer-heading-icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -799,11 +910,10 @@
               <p class="footer-hours-note">Please call ahead to confirm<br>Sunday &amp; holiday timings.</p>
             </div>
           </div>
-
-          <button type="button" class="btn btn-footer-outline" data-open-modal="appointment-modal">
+          <a href="appointment/index.html" class="btn btn-footer-outline">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             Book an Appointment
-          </button>
+          </a>
         </div>
       </div>
 
@@ -820,85 +930,24 @@
     </div>
   </footer>
 
-  <!-- =========================================================
-       APPOINTMENT REQUEST MODAL
-       ========================================================= -->
-  <div class="modal-backdrop" id="appointment-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" data-close-modal aria-label="Close appointment form">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
-
-      <p class="eyebrow">Request a Visit</p>
-      <h2 id="modal-title" class="modal-title">Book an Appointment</h2>
-      <p class="modal-desc">Fill in your details and we will confirm your slot via WhatsApp or phone call.</p>
-
-      <form id="appointment-form" class="appointment-form" novalidate>
-        <div class="form-group">
-          <label for="appt-name">Full Name <span class="req">*</span></label>
-          <input type="text" id="appt-name" name="name" placeholder="Enter your full name" autocomplete="name" required>
-          <span class="field-error" id="err-name" role="alert"></span>
-        </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="appt-phone">Phone Number <span class="req">*</span></label>
-            <input type="tel" id="appt-phone" name="phone" placeholder="+91 98XXX XXXXX" autocomplete="tel" required>
-            <span class="field-error" id="err-phone" role="alert"></span>
-          </div>
-          <div class="form-group">
-            <label for="appt-date">Preferred Date <span class="req">*</span></label>
-            <input type="date" id="appt-date" name="date" required>
-            <span class="field-error" id="err-date" role="alert"></span>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="appt-time">Preferred Time <span class="req">*</span></label>
-            <select id="appt-time" name="time" required>
-              <option value="">Select time slot</option>
-              <option value="09:00 AM">09:00 AM</option>
-              <option value="10:00 AM">10:00 AM</option>
-              <option value="11:00 AM">11:00 AM</option>
-              <option value="12:00 PM">12:00 PM</option>
-              <option value="01:00 PM">01:00 PM</option>
-              <option value="05:00 PM">05:00 PM</option>
-              <option value="06:00 PM">06:00 PM</option>
-              <option value="07:00 PM">07:00 PM</option>
-              <option value="08:00 PM">08:00 PM</option>
-            </select>
-            <span class="field-error" id="err-time" role="alert"></span>
-          </div>
-          <div class="form-group">
-            <label for="appt-treatment">Treatment</label>
-            <select id="appt-treatment" name="treatment">
-              <option value="General Checkup">General Checkup</option>
-              <option value="Scaling & Polishing">Scaling &amp; Polishing</option>
-              <option value="Root Canal Treatment">Root Canal Treatment</option>
-              <option value="Dental Fillings">Dental Fillings</option>
-              <option value="Crowns & Bridges">Crowns &amp; Bridges</option>
-              <option value="Smile Designing">Smile Designing</option>
-              <option value="Orthodontic Treatment">Orthodontic Treatment</option>
-              <option value="Tooth Extraction">Tooth Extraction</option>
-              <option value="Post & Core">Post &amp; Core</option>
-              <option value="Full Mouth Rehabilitation">Full Mouth Rehabilitation</option>
-              <option value="Complete Dentures">Complete Dentures</option>
-              <option value="Dental Implants">Dental Implants</option>
-              <option value="Veneers">Veneers</option>
-            </select>
-          </div>
-        </div>
-
-        <button type="submit" class="btn btn-primary btn-full btn-lg">
-          Confirm Request via WhatsApp
-        </button>
-
-        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
+  <!-- Lightbox for Clinic Gallery Tiles -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox-btn lightbox-close" id="lightbox-close" aria-label="Close gallery viewer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button type="button" class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous photo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next photo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
   </div>
 
   <script src="script.js" defer></script>
+  <script src="inner.js" defer></script>
 </body>
 </html>

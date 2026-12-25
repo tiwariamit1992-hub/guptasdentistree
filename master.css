@@ -1,0 +1,555 @@
+/* ==========================================================================
+   Gupta's Dentistree — Master Unified Homepage & Clinical Module Styles
+   Strictly uses the 9 global design tokens defined in styles.css:
+   #0F4C4C, #B8DED3, #DCEBE5, #FAFBF9, #FFFFFF, #263238, #667477, #E3EAE7, #286B5E
+   ========================================================================== */
+
+/* Hero enhancements (preserves our visual design + adds Udit's stat pills) */
+.master-hero {
+  background-color: var(--color-bg);
+  background-image: linear-gradient(108deg, var(--color-surface) 0%, var(--color-bg) 52%, var(--color-accent) 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.master-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-border);
+}
+
+.master-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.master-hero-pill svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.hero-badge-card {
+  position: absolute;
+  right: 28px;
+  bottom: 24px;
+  z-index: 3;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  box-shadow: var(--shadow-md);
+  max-width: 310px;
+}
+
+.hero-badge-kicker {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+}
+
+.hero-badge-title {
+  display: block;
+  margin-top: 2px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.hero-badge-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+/* Balanced alternating section surfaces (strict 9-token palette) */
+.m-section {
+  padding-block: 44px;
+  background-color: var(--color-bg);
+}
+
+.m-section-surface {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.m-section-sage {
+  background-color: var(--color-accent);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.m-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-bottom: 24px;
+}
+
+.m-section-header-copy {
+  max-width: 760px;
+}
+
+.m-section-header-copy .section-desc {
+  margin-top: 10px;
+}
+
+/* Quick Answer / Summary Callout Box */
+.quick-answer-box {
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 20px 24px;
+  margin-bottom: 26px;
+}
+
+.quick-answer-box h2 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  color: var(--color-primary);
+  margin: 0 0 8px;
+}
+
+.quick-answer-box p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--color-text);
+  margin: 0;
+}
+
+/* Numbered Protocol Steps (compact inline list) */
+.protocol-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.protocol-item {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.8px;
+  line-height: 1.48;
+  color: var(--color-text);
+}
+
+.protocol-num {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Clinical Specialty Table */
+.table-wrap {
+  margin-top: 24px;
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+}
+
+.clinical-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.2px;
+  min-width: 640px;
+}
+
+.clinical-table thead th {
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  text-align: left;
+  font-weight: 600;
+  padding: 13px 16px;
+}
+
+.clinical-table tbody td {
+  padding: 13px 16px;
+  color: var(--color-text);
+  border-top: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.clinical-table tbody tr:nth-child(even) {
+  background-color: var(--color-bg);
+}
+
+.clinical-table a {
+  color: var(--color-primary);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.clinical-table a:hover {
+  color: var(--color-accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Detailed Treatment Grid (Image + Category + Description + Link) */
+.m-treat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.m-treat-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.protocol-list-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.gallery-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.m-treat-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out), transform 0.22s var(--ease-out);
+}
+
+.m-treat-card:hover {
+  border-color: var(--color-accent-dark);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.m-treat-media {
+  aspect-ratio: 16 / 10;
+  background-color: var(--color-accent);
+  overflow: hidden;
+}
+
+.m-treat-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s var(--ease-out);
+}
+
+.m-treat-card:hover .m-treat-media img {
+  transform: scale(1.04);
+}
+
+.m-treat-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.m-treat-cat {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+}
+
+.m-treat-body h3 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
+.m-treat-body p {
+  font-size: 13.8px;
+  line-height: 1.56;
+  color: var(--color-text-secondary);
+}
+
+.m-treat-more {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.m-treat-card:hover .m-treat-more {
+  color: var(--color-accent-dark);
+}
+
+/* Technology & Infection Control 3x2 Cards */
+.equip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.equip-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.equip-card:hover {
+  border-color: var(--color-accent-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.equip-media {
+  aspect-ratio: 16 / 10;
+  background-color: var(--color-accent);
+  overflow: hidden;
+}
+
+.equip-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.equip-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.equip-body h3 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.25;
+}
+
+.equip-body p {
+  font-size: 14px;
+  line-height: 1.58;
+  color: var(--color-text-secondary);
+}
+
+/* 6 Clinical Standards Grid */
+.standards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.standard-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.standard-card h3 {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.standard-card p {
+  font-size: 14px;
+  line-height: 1.56;
+  color: var(--color-text-secondary);
+}
+
+/* Clinical Detail Summary Box on Treatment Pages */
+.summary-table-wrap {
+  margin: 20px 0 26px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+.summary-table th {
+  width: 34%;
+  text-align: left;
+  padding: 11px 16px;
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  font-weight: 600;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.summary-table td {
+  padding: 11px 16px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.summary-table tr:last-child th,
+.summary-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Location + Embedded Map Split */
+.location-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: clamp(24px, 3.5vw, 44px);
+  align-items: stretch;
+}
+
+.location-map {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  min-height: 330px;
+  background-color: var(--color-accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  border: 0;
+  display: block;
+}
+
+/* Review Standard Banner inside Deep Teal Section */
+.review-standard-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: rgba(184, 222, 211, 0.16);
+  border: 1px solid rgba(184, 222, 211, 0.32);
+  color: var(--color-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Doctor Meta Row inside alternating panels */
+.doctor-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+  font-size: 13.8px;
+  color: var(--color-text-secondary);
+}
+
+.doctor-meta-list strong {
+  color: var(--color-text);
+}
+
+/* Treatment page clinician card */
+.clinician-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  margin-top: 24px;
+}
+
+.clinician-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+/* Responsive */
+@media (max-width: 1120px) {
+  .m-treat-grid,
+  .m-treat-grid-3,
+  .gallery-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .equip-grid,
+  .standards-grid,
+  .protocol-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-badge-card {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .location-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .m-section {
+    padding-block: 30px;
+  }
+  .m-treat-grid,
+  .m-treat-grid-3,
+  .equip-grid,
+  .standards-grid,
+  .protocol-list,
+  .protocol-list-2,
+  .gallery-grid-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .clinician-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

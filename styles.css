@@ -4,20 +4,29 @@
    ========================================================================== */
 
 :root {
-  /* Approved Brand Color Palette */
-  --color-primary: #004D40;
-  --color-primary-dark: #003F36;
-  --color-footer-bg: #00372F;
-  --color-secondary: #087A67;
-  --color-check: #1E9E76;
-  --color-mint: #DDF1EA;
-  --color-soft-mint: #F0F8F5;
-  --color-white: #FFFFFF;
-  --color-off-white: #FAFCFB;
-  --color-text: #142B28;
-  --color-text-secondary: #52635F;
-  --color-border: #DCEAE5;
+  /* Approved Global Design Tokens (Master 9-Color System) */
+  --color-primary: #0F4C4C;          /* Deep Teal */
+  --color-secondary: #B8DED3;        /* Mint Green */
+  --color-accent: #DCEBE5;           /* Soft Sage */
+  --color-bg: #FAFBF9;               /* Warm Off-White */
+  --color-surface: #FFFFFF;          /* White */
+  --color-text: #263238;             /* Deep Charcoal */
+  --color-text-secondary: #667477;   /* Muted Grey */
+  --color-border: #E3EAE7;           /* Soft Grey */
+  --color-accent-dark: #286B5E;      /* Deep Green (hover/active/highlights) */
+
+  /* Semantic Aliases — strictly derived from the 9 global tokens */
+  --color-primary-dark: var(--color-primary);
+  --color-footer-bg: var(--color-primary);
+  --color-check: var(--color-accent-dark);
+  --color-mint: var(--color-secondary);
+  --color-soft-mint: var(--color-accent);
+  --color-white: var(--color-surface);
+  --color-off-white: var(--color-bg);
+
+  /* Functional status colors only (never decorative) */
   --color-star: #F4B400;
+  --color-error: #C0392B;
 
   /* Typography */
   --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -32,9 +41,9 @@
   --radius-xl: 20px;
 
   /* Subtle elevation */
-  --shadow-sm: 0 2px 10px rgba(0, 63, 54, 0.05);
-  --shadow-md: 0 10px 28px rgba(0, 63, 54, 0.09);
-  --shadow-dropdown: 0 16px 40px rgba(0, 45, 38, 0.14);
+  --shadow-sm: 0 2px 10px rgba(15, 76, 76, 0.05);
+  --shadow-md: 0 10px 28px rgba(15, 76, 76, 0.08);
+  --shadow-dropdown: 0 16px 40px rgba(15, 76, 76, 0.14);
 
   /* Transitions */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -60,7 +69,7 @@ body {
   font-size: 16px;
   line-height: 1.6;
   color: var(--color-text);
-  background-color: var(--color-white);
+  background-color: var(--color-bg);
   overflow-x: clip;
   max-width: 100%;
   -webkit-font-smoothing: antialiased;
@@ -91,7 +100,7 @@ h1, h2, h3, p, blockquote {
 }
 
 :focus-visible {
-  outline: 2.5px solid var(--color-secondary);
+  outline: 2.5px solid var(--color-accent-dark);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -127,7 +136,7 @@ h1, h2, h3, p, blockquote {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
   margin-bottom: 12px;
 }
 
@@ -180,9 +189,9 @@ h1, h2, h3, p, blockquote {
   border-color: var(--color-primary);
 }
 .btn-primary:hover {
-  background-color: var(--color-primary-dark);
-  border-color: var(--color-primary-dark);
-  box-shadow: 0 8px 20px rgba(0, 63, 54, 0.2);
+  background-color: var(--color-accent-dark);
+  border-color: var(--color-accent-dark);
+  box-shadow: 0 8px 20px rgba(15, 76, 76, 0.2);
   transform: translateY(-1px);
 }
 
@@ -383,7 +392,7 @@ h1, h2, h3, p, blockquote {
 }
 
 .dropdown-grid a:hover {
-  background-color: var(--color-soft-mint);
+  background-color: var(--color-accent);
   color: var(--color-primary);
 }
 
@@ -400,7 +409,7 @@ h1, h2, h3, p, blockquote {
   color: var(--color-primary);
 }
 .dropdown-footer-link:hover {
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
 }
 
 /* Header Right Stacked Phone + CTA */
@@ -473,7 +482,7 @@ h1, h2, h3, p, blockquote {
 .hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(108deg, #FFFFFF 0%, #FAFCFB 44%, #EDF6F3 100%);
+  background: linear-gradient(108deg, var(--color-surface) 0%, var(--color-bg) 52%, var(--color-accent) 100%);
   min-height: 520px;
   display: flex;
   align-items: center;
@@ -501,12 +510,12 @@ h1, h2, h3, p, blockquote {
   inset: 0;
   background: linear-gradient(
     90deg,
-    #FFFFFF 0%,
-    #FAFCFB 38%,
-    rgba(250, 252, 251, 0.96) 46%,
-    rgba(250, 252, 251, 0.52) 56%,
-    rgba(250, 252, 251, 0.08) 68%,
-    rgba(250, 252, 251, 0) 76%
+    #FAFBF9 0%,
+    #FAFBF9 38%,
+    rgba(250, 251, 249, 0.96) 46%,
+    rgba(250, 251, 249, 0.52) 56%,
+    rgba(250, 251, 249, 0.08) 68%,
+    rgba(250, 251, 249, 0) 76%
   );
 }
 
@@ -593,8 +602,8 @@ h1, h2, h3, p, blockquote {
 .stats-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  background-color: var(--color-mint);
-  border: 1px solid rgba(0, 77, 64, 0.08);
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: 24px 12px;
 }
@@ -725,14 +734,14 @@ h1, h2, h3, p, blockquote {
 }
 
 .treatment-card:hover {
-  border-color: var(--color-secondary);
-  background-color: var(--color-soft-mint);
+  border-color: var(--color-accent-dark);
+  background-color: var(--color-accent);
   box-shadow: var(--shadow-sm);
   transform: translateY(-3px);
 }
 
 .treatment-card:hover .treatment-icon {
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
   transform: scale(1.06);
 }
 
@@ -1456,7 +1465,7 @@ h1, h2, h3, p, blockquote {
   /* Hero adapts cleanly */
   .hero {
     min-height: auto;
-    background: linear-gradient(180deg, #FAFCFB 0%, #EDF6F3 100%);
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-accent) 100%);
   }
 
   .hero-media {

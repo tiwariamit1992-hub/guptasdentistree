@@ -17,7 +17,7 @@
 .page-hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(112deg, #FFFFFF 0%, #FAFCFB 48%, #E6F4EE 100%);
+  background: var(--color-bg);
   border-bottom: 1px solid var(--color-border);
   padding-block: clamp(48px, 6vw, 80px);
   min-height: 290px;
@@ -26,7 +26,7 @@
 }
 
 .page-hero-has-bg {
-  background: #F0F8F5;
+  background: var(--color-accent);
 }
 
 .page-hero-bg {
@@ -48,9 +48,9 @@
   background: linear-gradient(
     94deg,
     rgba(255, 255, 255, 0.94) 0%,
-    rgba(244, 250, 247, 0.88) 34%,
-    rgba(240, 248, 245, 0.38) 58%,
-    rgba(0, 63, 54, 0.06) 100%
+    rgba(250, 251, 249, 0.88) 34%,
+    rgba(220, 235, 229, 0.38) 58%,
+    rgba(15, 76, 76, 0.06) 100%
   );
 }
 
@@ -118,10 +118,10 @@
 .page-hero-banner .page-hero-overlay {
   background: linear-gradient(
     92deg,
-    rgba(0, 46, 39, 0.86) 0%,
-    rgba(0, 63, 54, 0.68) 38%,
-    rgba(0, 63, 54, 0.24) 64%,
-    rgba(0, 38, 32, 0.08) 100%
+    rgba(15, 76, 76, 0.88) 0%,
+    rgba(15, 76, 76, 0.68) 38%,
+    rgba(15, 76, 76, 0.24) 64%,
+    rgba(15, 76, 76, 0.08) 100%
   );
 }
 
@@ -317,7 +317,7 @@
 }
 
 .breadcrumbs a {
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
   font-weight: 500;
   transition: color 0.18s ease;
 }
@@ -336,18 +336,18 @@
 /* Section Rhythm Helpers
    ========================================================================== */
 .inner-section {
-  padding-block: clamp(48px, 5.5vw, 76px);
-  background-color: var(--color-white);
+  padding-block: clamp(44px, 5vw, 68px);
+  background-color: var(--color-bg);
 }
 
 .inner-section-alt {
-  background-color: var(--color-off-white);
-  border-top: 1px solid rgba(220, 234, 229, 0.55);
-  border-bottom: 1px solid rgba(220, 234, 229, 0.55);
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .inner-section-mint {
-  background-color: var(--color-soft-mint);
+  background-color: var(--color-accent);
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
 }
@@ -413,7 +413,7 @@
 }
 
 .prose a {
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -481,10 +481,13 @@
   transition: border-color 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out), transform 0.22s var(--ease-out);
 }
 
-.info-card:hover {
-  border-color: var(--color-secondary);
-  box-shadow: var(--shadow-sm);
-  transform: translateY(-2px);
+.info-card:hover,
+.doctor-card:hover,
+.treatment-dir-card:hover,
+.blog-card:hover,
+.gallery-item:hover,
+.faq-item.is-open {
+  border-color: var(--color-accent-dark);
 }
 
 .info-card-mint {
@@ -567,7 +570,7 @@
 }
 
 .doctor-card-media {
-  background: linear-gradient(180deg, #EDF6F3 0%, #DDF1EA 100%);
+  background: var(--color-accent);
   aspect-ratio: 4 / 4.2;
   overflow: hidden;
   position: relative;
@@ -614,7 +617,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
 }
 
 .doctor-name {
@@ -684,7 +687,7 @@
 
 .profile-sidebar-photo {
   aspect-ratio: 4 / 4.6;
-  background: linear-gradient(180deg, #EDF6F3 0%, #DDF1EA 100%);
+  background: var(--color-accent);
   overflow: hidden;
 }
 
@@ -1164,7 +1167,7 @@
 .blog-date {
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }

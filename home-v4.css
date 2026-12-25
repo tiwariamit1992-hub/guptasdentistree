@@ -158,7 +158,7 @@
 
 .dentist-panel-media {
   position: relative;
-  background: linear-gradient(180deg, #EBF5F1 0%, #DDF1EA 100%);
+  background: var(--color-accent);
   height: 460px;
   max-height: 460px;
   overflow: hidden;
@@ -185,7 +185,7 @@
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: var(--color-secondary);
+  color: var(--color-accent-dark);
 }
 
 .dentist-panel-name {
@@ -426,12 +426,12 @@
    11. FINAL APPOINTMENT CTA BANNER
    ========================================================================== */
 .v4-final-cta {
-  background: linear-gradient(120deg, #004D40 0%, #003F36 100%);
-  color: var(--color-white);
+  background-color: var(--color-primary);
+  color: var(--color-surface);
   padding-block: 44px;
   position: relative;
   overflow: hidden;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .final-cta-art {

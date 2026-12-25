@@ -7,8 +7,28 @@
 (() => {
   'use strict';
 
-  /* 1. Sticky Header Elevation on Scroll */
+  /* 1. Sticky Header Elevation on Scroll + Shared Clinic Timing Strip */
   const header = document.getElementById('site-header');
+  if (header && !header.querySelector('.header-topbar')) {
+    const topbar = document.createElement('div');
+    topbar.className = 'header-topbar';
+    topbar.innerHTML =
+      '<div class="container header-topbar-inner">' +
+        '<span class="header-topbar-item header-topbar-hours">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+            '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>' +
+          '</svg>' +
+          '<span>Mon&ndash;Sat: 09:30 AM &ndash; 01:30 PM &middot; 05:00 PM &ndash; 09:00 PM</span>' +
+        '</span>' +
+        '<a href="tel:+919828625984" class="header-topbar-item header-topbar-phone" aria-label="Call Gupta\'s Dentistree at +91 98286 25984">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+            '<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>' +
+          '</svg>' +
+          '<span>+91 98286 25984</span>' +
+        '</a>' +
+      '</div>';
+    header.prepend(topbar);
+  }
   const updateHeader = () => {
     if (!header) return;
     header.classList.toggle('is-scrolled', window.scrollY > 12);
@@ -44,17 +64,56 @@
     });
   }
 
-  /* 3. Treatments Dropdown Toggle (click/keyboard + click-outside) */
+  /* 3. Treatments Dropdown (continuous hover + close delay, keyboard focus, mobile tap) */
   const dropdownItem = document.querySelector('.nav-item-dropdown');
   const dropdownToggle = document.getElementById('treatments-toggle');
+  let dropdownCloseTimer = null;
+  const isDesktopHover = () => window.matchMedia('(hover: hover) and (pointer: fine)').matches && window.innerWidth > 1024;
+
+  const clearDropdownTimer = () => {
+    if (dropdownCloseTimer) {
+      clearTimeout(dropdownCloseTimer);
+      dropdownCloseTimer = null;
+    }
+  };
 
   const setDropdown = (open) => {
     if (!dropdownItem || !dropdownToggle) return;
+    clearDropdownTimer();
     dropdownItem.classList.toggle('is-open', open);
     dropdownToggle.setAttribute('aria-expanded', String(open));
   };
 
+  const scheduleDropdownClose = () => {
+    clearDropdownTimer();
+    dropdownCloseTimer = setTimeout(() => {
+      setDropdown(false);
+    }, 180);
+  };
+
   if (dropdownToggle && dropdownItem) {
+    // Desktop hover across trigger + dropdown panel as one continuous area
+    dropdownItem.addEventListener('mouseenter', () => {
+      if (isDesktopHover()) setDropdown(true);
+    });
+    dropdownItem.addEventListener('mouseleave', () => {
+      if (isDesktopHover()) scheduleDropdownClose();
+    });
+
+    // Keyboard accessibility: open on focusin, close when focus leaves wrapper
+    dropdownItem.addEventListener('focusin', () => {
+      if (window.innerWidth > 1024) setDropdown(true);
+    });
+    dropdownItem.addEventListener('focusout', (e) => {
+      if (window.innerWidth > 1024) {
+        const next = e.relatedTarget;
+        if (!next || !dropdownItem.contains(next)) {
+          scheduleDropdownClose();
+        }
+      }
+    });
+
+    // Click/tap toggle (works seamlessly on mobile, touch, and keyboard Enter/Space)
     dropdownToggle.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopPropagation();
@@ -68,9 +127,11 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
+        const wasInside = dropdownItem.contains(document.activeElement);
         setDropdown(false);
         closeMobileNav();
         closeModal();
+        if (wasInside) dropdownToggle.focus();
       }
     });
   }

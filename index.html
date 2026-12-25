@@ -85,16 +85,33 @@
       '</div><div class="grid grid-cols-2 gap-1.5">' + gridHtml + '</div></div>';
     wrap.appendChild(dd);
 
+    var ddCloseTimer = null;
+    var clearDdTimer = function () { if (ddCloseTimer) { clearTimeout(ddCloseTimer); ddCloseTimer = null; } };
     var setDd = function (open) {
+      clearDdTimer();
       dd.hidden = !open;
       navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
       if (chevron) chevron.classList.toggle('rotate-180', open);
     };
+    var scheduleDdClose = function () {
+      clearDdTimer();
+      ddCloseTimer = setTimeout(function () { setDd(false); }, 180);
+    };
     wrap.addEventListener('mouseenter', function () { setDd(true); });
-    wrap.addEventListener('mouseleave', function () { setDd(false); });
+    wrap.addEventListener('mouseleave', scheduleDdClose);
+    wrap.addEventListener('focusin', function () { setDd(true); });
+    wrap.addEventListener('focusout', function (e) {
+      if (!e.relatedTarget || !wrap.contains(e.relatedTarget)) scheduleDdClose();
+    });
     navBtn.addEventListener('click', function () { setDd(dd.hidden); });
     document.addEventListener('mousedown', function (e) { if (!wrap.contains(e.target)) setDd(false); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDd(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        var inside = wrap.contains(document.activeElement);
+        setDd(false);
+        if (inside) navBtn.focus();
+      }
+    });
   }
 
   // 3. Mobile Navigation Drawer

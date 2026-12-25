@@ -265,7 +265,7 @@ h1, h2, h3, p, blockquote {
   position: sticky;
   top: 0;
   z-index: 100;
-  height: var(--header-height);
+  height: auto;
   background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -277,8 +277,63 @@ h1, h2, h3, p, blockquote {
   box-shadow: 0 4px 20px rgba(0, 63, 54, 0.08);
 }
 
+/* Shared Top Clinic Timing Strip (Unified Global Header) */
+.header-topbar {
+  background-color: #123B40;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.header-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  padding-block: 8px;
+  flex-wrap: wrap;
+}
+
+.header-topbar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.header-topbar-phone {
+  color: #FFFFFF;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.header-topbar-phone:hover,
+.header-topbar-phone:focus-visible {
+  color: #C6A77A;
+}
+
+.header-topbar svg {
+  width: 14px;
+  height: 14px;
+  color: #C6A77A;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .header-topbar {
+    display: none;
+  }
+}
+
+@media (min-width: 1025px) {
+  html {
+    scroll-padding-top: calc(var(--header-height) + 34px);
+  }
+}
+
 .header-inner {
-  height: 100%;
+  height: var(--header-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -336,16 +391,16 @@ h1, h2, h3, p, blockquote {
   transform: scaleX(1);
 }
 
-/* Treatments Dropdown */
+/* Treatments Dropdown (Continuous Hover Area — Zero Gap) */
 .nav-item-dropdown {
   position: relative;
 }
 
 .dropdown-menu {
   position: absolute;
-  top: calc(100% + 14px);
+  top: calc(100% + 10px);
   left: 50%;
-  transform: translateX(-50%) translateY(8px);
+  transform: translateX(-50%) translateY(6px);
   width: 520px;
   background-color: var(--color-white);
   border: 1px solid var(--color-border);
@@ -355,12 +410,22 @@ h1, h2, h3, p, blockquote {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.2s var(--ease-out), transform 0.2s var(--ease-out), visibility 0.2s;
+  transition: opacity 0.18s var(--ease-out), transform 0.18s var(--ease-out), visibility 0.18s;
   z-index: 120;
 }
 
-.nav-item-dropdown.is-open .dropdown-menu,
-.nav-item-dropdown:hover .dropdown-menu {
+/* Invisible hover bridge spanning the gap between trigger and dropdown panel */
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -18px;
+  left: -12px;
+  right: -12px;
+  height: 20px;
+  background: transparent;
+}
+
+.nav-item-dropdown.is-open .dropdown-menu {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
@@ -369,6 +434,11 @@ h1, h2, h3, p, blockquote {
 
 .nav-item-dropdown.is-open .nav-dropdown-toggle svg {
   transform: rotate(180deg);
+}
+
+.nav-item-dropdown.is-open .nav-dropdown-toggle {
+  color: var(--color-primary);
+  font-weight: 600;
 }
 
 .nav-dropdown-toggle svg {

@@ -167,11 +167,25 @@
 
       if (!valid) return;
 
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn && submitBtn.dataset.cooldown === '1') return;
+
       const waUrl = `https://wa.me/919828625984?text=${encodeURIComponent(lines.join('\n'))}`;
       if (statusEl) {
-        statusEl.textContent = 'Form validated. Opening WhatsApp with your enquiry (note: server-side email storage awaits WordPress backend connection).';
+        statusEl.textContent = 'Opening WhatsApp with your pre-filled enquiry. Please press Send in WhatsApp—this static form does not store or confirm appointments automatically. You may also call +91 98286 25984.';
       }
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      if (submitBtn) {
+        submitBtn.dataset.cooldown = '1';
+        submitBtn.disabled = true;
+        setTimeout(() => {
+          submitBtn.dataset.cooldown = '0';
+          submitBtn.disabled = false;
+        }, 4000);
+      }
+      const popup = window.open(waUrl, '_blank', 'noopener,noreferrer');
+      if (!popup && statusEl) {
+        statusEl.textContent = 'Pop-up blocked. Please use the floating WhatsApp Clinic button, call +91 98286 25984, or email drajaygupta3@gmail.com to send your enquiry.';
+      }
     });
   });
 })();

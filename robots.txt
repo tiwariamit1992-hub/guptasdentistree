@@ -1,0 +1,27 @@
+# Gupta's Dentistree — robots.txt (Conservative, Standards-Compliant Policy)
+# Production domain: https://guptasdentistree.com/
+# Note: Adjust training-crawler policies below only after clinic owner approval.
+
+# Standard search engine indexing (Google, Bing, DuckDuckGo, etc.)
+User-agent: *
+Allow: /
+
+# OpenAI Search indexing & user-requested fetches allowed; model training paused pending owner policy
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+# Google AI training / grounding opt-out pending owner policy (does not affect Google Search ranking)
+User-agent: Google-Extended
+Disallow: /
+
+# Anthropic training crawler paused pending owner policy
+User-agent: ClaudeBot
+Disallow: /
+
+Sitemap: https://guptasdentistree.com/sitemap.xml

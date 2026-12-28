@@ -4,21 +4,23 @@
    ========================================================================== */
 
 :root {
-  /* Approved Global Design Tokens (Master 9-Color System) */
-  --color-primary: #0F4C4C;          /* Deep Teal */
-  --color-secondary: #B8DED3;        /* Mint Green */
-  --color-accent: #DCEBE5;           /* Soft Sage */
-  --color-bg: #FAFBF9;               /* Warm Off-White */
-  --color-surface: #FFFFFF;          /* White */
-  --color-text: #263238;             /* Deep Charcoal */
-  --color-text-secondary: #667477;   /* Muted Grey */
-  --color-border: #E3EAE7;           /* Soft Grey */
-  --color-accent-dark: #286B5E;      /* Deep Green (hover/active/highlights) */
+  /* Approved Option A Unified Palette (matches approved homepage index.html) */
+  --color-primary: #123B40;          /* Primary Dark Teal */
+  --color-primary-dark: #0D2D31;     /* Primary Hover Teal */
+  --color-secondary: #DCE5E2;        /* Soft Border-Mist (replaces old mint for fills/curves; gold used sparingly) */
+  --color-accent: #E9F2EF;           /* Soft Surface */
+  --color-bg: #FAF8F3;               /* Warm Ivory Main Background */
+  --color-surface: #FFFFFF;          /* White Surface */
+  --color-text: #243238;             /* Main Text */
+  --color-text-secondary: #526168;   /* Secondary Text */
+  --color-border: #DCE5E2;           /* Border */
+  --color-accent-dark: #0D2D31;      /* Active / Hover / Checkmark Teal */
+  --color-gold: #C6A77A;             /* Muted Gold Accent (sparingly — borders/hairlines/small highlights) */
+  --color-gold-dark: #8A6B3F;        /* Dark Gold Accent (sparingly — accessible accent text) */
 
-  /* Semantic Aliases — strictly derived from the 9 global tokens */
-  --color-primary-dark: var(--color-primary);
+  /* Semantic Aliases — strictly derived from Option A tokens */
   --color-footer-bg: var(--color-primary);
-  --color-check: var(--color-accent-dark);
+  --color-check: var(--color-primary);
   --color-mint: var(--color-secondary);
   --color-soft-mint: var(--color-accent);
   --color-white: var(--color-surface);
@@ -40,10 +42,10 @@
   --radius-lg: 16px;
   --radius-xl: 20px;
 
-  /* Subtle elevation */
-  --shadow-sm: 0 2px 10px rgba(15, 76, 76, 0.05);
-  --shadow-md: 0 10px 28px rgba(15, 76, 76, 0.08);
-  --shadow-dropdown: 0 16px 40px rgba(15, 76, 76, 0.14);
+  /* Subtle elevation (derived from #123B40) */
+  --shadow-sm: 0 2px 10px rgba(18, 59, 64, 0.05);
+  --shadow-md: 0 10px 28px rgba(18, 59, 64, 0.08);
+  --shadow-dropdown: 0 16px 40px rgba(18, 59, 64, 0.14);
 
   /* Transitions */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -191,7 +193,7 @@ h1, h2, h3, p, blockquote {
 .btn-primary:hover {
   background-color: var(--color-accent-dark);
   border-color: var(--color-accent-dark);
-  box-shadow: 0 8px 20px rgba(15, 76, 76, 0.2);
+  box-shadow: 0 8px 20px rgba(18, 59, 64, 0.2);
   transform: translateY(-1px);
 }
 
@@ -580,8 +582,8 @@ h1, h2, h3, p, blockquote {
   inset: 0;
   background: linear-gradient(
     90deg,
-    #FAFBF9 0%,
-    #FAFBF9 38%,
+    #FAF8F3 0%,
+    #FAF8F3 38%,
     rgba(250, 251, 249, 0.96) 46%,
     rgba(250, 251, 249, 0.52) 56%,
     rgba(250, 251, 249, 0.08) 68%,
@@ -1859,7 +1861,7 @@ h1, h2, h3, p, blockquote {
   background-color: var(--color-primary);
   color: var(--color-surface);
   border: 1px solid rgba(184, 222, 211, 0.45);
-  box-shadow: 0 10px 26px rgba(15, 76, 76, 0.28);
+  box-shadow: 0 10px 26px rgba(18, 59, 64, 0.28);
   font-family: var(--font-body);
   font-size: 14px;
   font-weight: 600;
@@ -1874,7 +1876,7 @@ h1, h2, h3, p, blockquote {
   background-color: var(--color-accent-dark);
   color: var(--color-surface);
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(15, 76, 76, 0.34);
+  box-shadow: 0 14px 32px rgba(18, 59, 64, 0.34);
   outline: 2px solid var(--color-secondary);
   outline-offset: 2px;
 }
@@ -1909,3 +1911,9 @@ h1, h2, h3, p, blockquote {
     display: none !important;
   }
 }
+
+
+/* Option A restrained muted-gold accent details (no large gold backgrounds) */
+.eyebrow::before { background: var(--color-gold); }
+.helpful-resources { border-top: 2px solid rgba(198, 167, 122, 0.45); }
+.quick-answer-box { border-left-color: var(--color-gold); }
